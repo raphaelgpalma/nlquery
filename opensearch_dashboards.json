@@ -1,0 +1,10 @@
+{
+  "id": "nlquery",
+  "version": "1.0.0",
+  "opensearchDashboardsVersion": "2.19.1",
+  "configPath": ["nlquery"],
+  "server": true,
+  "ui": true,
+  "requiredPlugins": [],
+  "optionalPlugins": []
+}

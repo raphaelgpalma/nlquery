@@ -1,0 +1,12 @@
+{
+  "name": "nlquery",
+  "version": "1.0.0",
+  "description": "A plugin that displays NL Query in an iframe",
+  "main": "target/public/nlquery.plugin.js",
+  "opensearchDashboards": {
+    "version": "2.19.1"
+  },
+  "scripts": {},
+  "devDependencies": {},
+  "dependencies": {}
+}
